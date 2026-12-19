@@ -31,7 +31,12 @@ form{display:grid;gap:.8rem}label{font-weight:700;font-size:.92rem}input[type=te
 .msg.err{background:var(--bad-bg);color:var(--bad)}.msg.ok{background:var(--good-bg);color:var(--good)}
 .empty{color:var(--ink-soft);padding:1rem;border:1px dashed var(--line);border-radius:10px;margin-top:1rem}
 .share{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}.hidden{display:none!important}
-@media(max-width:640px){.grid{grid-template-columns:1fr}.actions .btn,.share .btn{flex:1;justify-content:center}}
+.featured{border:2px solid var(--accent);background:var(--accent-soft)}
+.featured h2{margin:.1rem 0 .35rem;font-size:clamp(1.25rem,4.5vw,1.6rem)}
+.featured p{margin:.2rem 0;color:var(--ink-soft)}
+.featured-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1rem}
+.featured-actions .btn{flex:1;justify-content:center;font-size:1.08rem;padding:1rem 1.2rem;border-radius:10px;min-height:56px}
+@media(max-width:640px){.grid{grid-template-columns:1fr}.actions .btn,.share .btn{flex:1;justify-content:center}.featured-actions{flex-direction:column}.featured-actions .btn{width:100%}}
 </style></head><body>
 <header class="topbar"><div class="topbar-in"><a class="brand" href="./">GST<span>Recon</span></a><a class="btn" href="./">← Home</a><span style="margin-left:auto" id="authArea"><button class="btn" id="loginBtn">Owner Login</button></span></div></header>
 <main class="wrap">
@@ -42,6 +47,15 @@ form{display:grid;gap:.8rem}label{font-weight:700;font-size:.92rem}input[type=te
 <a class="btn" id="waShare" target="_blank" rel="noopener">WhatsApp par Share</a>
 </div>
 <div class="msg" id="pageMsg" role="status" style="margin-top:1rem"></div>
+
+<section class="card featured" aria-label="GST Return Notes PDF">
+<h2>📕 GST Return Notes (English + Hindi)</h2>
+<p>GSTR-1, GSTR-2B aur GSTR-3B ka fark, example ke saath. Ek hi PDF me English aur Hindi dono.</p>
+<div class="featured-actions">
+<a class="btn primary" href="GST_Notes_English_Hindi.pdf" target="_blank" rel="noopener">📖 Open PDF</a>
+<a class="btn" href="GST_Notes_English_Hindi.pdf" download="GST_Notes_English_Hindi.pdf">⬇️ Download PDF</a>
+</div>
+</section>
 
 <section class="card hidden" id="ownerBox">
 <h2 style="margin-top:0">➕ Naya Note Add Karo (Owner)</h2>
